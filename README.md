@@ -43,16 +43,16 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
-| 中金公司 | 项目实习生-量化研究(J19411) | 北京 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1203638.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
+| 中金公司 | 项目实习生-量化研究(J19411) | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203638.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 国信证券 | 研究岗实习生(J14112) | 深圳 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1205519.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 上海国泰海通证券资产管理 | 量化投资部-助理研究员岗（实习） | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1199806.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 聚宽投资 | 量化策略实习生(暑期) | 上海、北京、广州 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1200063.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 聚宽投资 | 量化策略实习生(寒假/春季) | 上海、北京、广州 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1200064.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 上海国泰海通证券资产管理 | 综合策略投资部-助理研究员岗 （衍生品方向）（实习） | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196451.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
-| 中国平安 | 量化建模实习生 | 深圳 | 2026-12-05 | — | [投递](https://jinliqiuzhi.com/jobs/1193054.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
+| 中国平安 | 量化建模实习生 | 深圳 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193054.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 中国平安 | 股票量化研究员实习生 | 深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1190506.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 中国平安 | 量化金工实习生 | 深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1181216.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
-| 国信证券 | 衍生品业务实习生(J13992) | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1183621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
+| 国信证券 | 衍生品业务实习生(J13992) | 北京 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 黑翼资产 | 探寻量化新星-冬季实训营 | 成都 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1178864.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
 | 国信证券 | 量化策略研究实习生(J14100) | 深圳 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1161526.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E9%87%8F%E5%8C%96%E7%A0%94%E7%A9%B6%E5%91%98) |
 
@@ -64,8 +64,8 @@
 | 中信建投期货 | 燃料油&沥青品种应届实习生（校招）J10636(J10636) | 北京 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1186496.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
 | 高盛高华 | 2027 ｜ APEJ ｜ Shanghai ｜ Global Investment Research ｜ Seasonal / Off Cycle Internship | 上海 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1184755.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
 | 高盛 | 2027 ｜ APEJ ｜ Shanghai ｜ Global Investment Research ｜ Seasonal / Off Cycle Internship | — | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1184735.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
-| 交银国际 | Research Intern | 香港 | 2026-11-28 | — | [投递](https://jinliqiuzhi.com/jobs/1179267.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
-| 平安期货 | 期货公司研究部实习生 | 深圳 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1171003.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
+| 交银国际 | Research Intern | 香港 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1179267.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
+| 平安期货 | 期货公司研究部实习生 | 深圳 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1171003.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
 | 越秀集团 | 广州期货-研究中心实习生 | 广州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1158462.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
 | 广州期货 | 广州期货-研究中心实习生 | 广州 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1154720.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E5%8D%96%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
 
@@ -75,11 +75,11 @@
 |---|---|---|---|---|---|
 | 中金公司 | 项目实习生-多资产研究(J20011) | 北京 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203639.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E4%B9%B0%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
 | 上海国泰海通证券资产管理 | 基金投资部-助理研究员岗（实习） | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196450.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E4%B9%B0%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
-| 中国平安 | 投研渠道支持实习生 | 深圳 | 2026-12-05 | — | [投递](https://jinliqiuzhi.com/jobs/1193052.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E4%B9%B0%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
-| 嘉实基金管理 | 日常实习-主权财富研究实习生 | — | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1187458.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E4%B9%B0%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
+| 中国平安 | 投研渠道支持实习生 | 深圳 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1193052.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E4%B9%B0%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
+| 嘉实基金管理 | 日常实习-主权财富研究实习生 | — | 2026-12-03 | — | [投递](https://jinliqiuzhi.com/jobs/1187458.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E4%B9%B0%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
 | 国投期货 | 固定收益部部实习生 | 深圳 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168715.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E4%B9%B0%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
 | 小红书 | 小红书资金管理实习生 | 上海 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1163960.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E4%B9%B0%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
-| 泰康 | 一般账户投资部实习生(J48100) | 北京 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1153480.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E4%B9%B0%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
+| 泰康 | 一般账户投资部实习生(J48100) | 北京 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153480.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E4%B9%B0%E6%96%B9%E5%88%86%E6%9E%90%E5%B8%88) |
 
 ## 证券交易员
 
@@ -105,13 +105,13 @@
 |---|---|---|---|---|---|
 | 国信证券 | 研究岗实习生(J14114) | 北京 | 2026-12-14 | — | [投递](https://jinliqiuzhi.com/jobs/1207796.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
 | 中金公司 | 项目实习生-信用销售组-华东客户组(J20014) | 上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203632.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
-| 东亚前海证券 | 财富管理部实习生（投资顾问方向） | 上海 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1196537.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
+| 东亚前海证券 | 财富管理部实习生（投资顾问方向） | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196537.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
 | 汇丰银行 | 中国学生计划-资本市场及证券服务部 | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197321.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
-| 南华期货 | “2028届星火计划”实习生项目 | 杭州 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198331.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
+| 南华期货 | “2028届星火计划”实习生项目 | 杭州 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1198331.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
 | 中金公司 | 项目实习生-利率销售组-华北销售组(J20005) | 北京 | 2026-12-04 | — | [投递](https://jinliqiuzhi.com/jobs/1192443.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
-| 中国平安 | 期货公司经纪业务部实习生 | 深圳 | 2026-12-02 | — | [投递](https://jinliqiuzhi.com/jobs/1190456.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
+| 中国平安 | 期货公司经纪业务部实习生 | 深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1190456.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
 | Societe Generale | TRAINEE: Financing and Advisory | — | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1190715.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
-| 中信建投期货 | 实习生（J10634）(J10634) | 杭州 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1176323.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
+| 中信建投期货 | 实习生（J10634）(J10634) | 杭州 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1176323.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=other) |
 
 ## 说明
 
