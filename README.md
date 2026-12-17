@@ -1,8 +1,8 @@
 # 2027 证券基金期货实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的证券基金期货方向的实习岗位，共 44 个，每天自动更新。
+最近 30 天企业官网新发布的证券基金期货方向的实习岗位，共 45 个，每天自动更新。
 
-最近更新：2026-12-16（北京时间）
+最近更新：2026-12-17（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_securities_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -28,7 +28,7 @@
 | 电气自动化 | [电气自动化校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Electrical-Campus) | — |
 | 汽车 | [汽车校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Automotive-Campus) | — |
 | 生物医药 | [生物医药校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Biopharma-Campus) | — |
-| 全部方向 | [近 7 天新岗位汇总](https://github.com/DeepLangAI/jinliqiuzhi-2027-Campus-Jobs) | |
+| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/DeepLangAI/jinliqiuzhi-2027-Jobs) | |
 
 ## 目录
 
@@ -36,7 +36,7 @@
 - [卖方分析师](#卖方分析师)（8）
 - [买方分析师](#买方分析师)（7）
 - [证券交易员](#证券交易员)（5）
-- [投资银行业务](#投资银行业务)（3）
+- [投资银行业务](#投资银行业务)（4）
 - [其他](#其他)（9）
 
 ## 量化研究员
@@ -98,6 +98,7 @@
 | 中金公司 | Project Intern, Corporate Solution (CS) Team(J20010) | 香港 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203634.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E6%8A%95%E8%B5%84%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A1) |
 | 上海国泰海通证券资产管理 | 结构金融部-ABS业务岗（实习） | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196453.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E6%8A%95%E8%B5%84%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A1) |
 | 上海国泰海通证券资产管理 | 不动产投资部-Reits业务岗（实习） | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196452.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E6%8A%95%E8%B5%84%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A1) |
+| 老虎证券 | 投行实习生 | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1211548.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_securities_internship&utm_content=%E6%8A%95%E8%B5%84%E9%93%B6%E8%A1%8C%E4%B8%9A%E5%8A%A1) |
 
 ## 其他
 
