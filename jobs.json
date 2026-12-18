@@ -1,7 +1,58 @@
 {
-  "updated": "2026-12-17",
-  "from": "2026-11-18",
+  "updated": "2026-12-18",
+  "from": "2026-11-19",
   "jobs": [
+    {
+      "id": 1214605,
+      "title": "债券研究部转债组实习生(J73974)",
+      "company": "泰康保险集团股份有限公司",
+      "brand": "泰康",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
+      "company_tags": [],
+      "url": "https://jobtaikang.zhiye.com/intern/detail?jobAdId=8c36dd21-0ff8-46b8-8232-351a0b9d0ea0",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "金融",
+      "subcategory": "证券/基金/期货",
+      "category_l3": "量化研究员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "经济学和金融学知识",
+        "英语水平较好",
+        "Python编程经验"
+      ],
+      "posted_at": "2026-12-17T03:02:13",
+      "first_seen_at": "2026-12-17T20:44:40.950367",
+      "last_seen_at": "2026-12-17T20:46:07.724065"
+    },
     {
       "id": 1208999,
       "title": "金融交易员/实习生",
@@ -52,7 +103,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-16T19:19:28.464261"
+      "last_seen_at": "2026-12-17T19:19:22.992252"
     },
     {
       "id": 1208998,
@@ -103,7 +154,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T19:20:55.744353",
-      "last_seen_at": "2026-12-16T19:19:28.464261"
+      "last_seen_at": "2026-12-17T19:19:22.992252"
     },
     {
       "id": 1207796,
@@ -162,7 +213,7 @@
       ],
       "posted_at": "2026-12-14T02:55:31",
       "first_seen_at": "2026-12-14T21:10:22.014297",
-      "last_seen_at": "2026-12-16T21:10:22.521813"
+      "last_seen_at": "2026-12-17T21:04:39.713954"
     },
     {
       "id": 1205518,
@@ -226,7 +277,7 @@
       "skills": [],
       "posted_at": "2026-12-11T05:30:34",
       "first_seen_at": "2026-12-11T21:30:57.407416",
-      "last_seen_at": "2026-12-16T21:10:22.521813"
+      "last_seen_at": "2026-12-17T21:04:39.713954"
     },
     {
       "id": 1204815,
@@ -276,7 +327,7 @@
       ],
       "posted_at": "2026-12-11T05:00:00",
       "first_seen_at": "2026-12-11T20:31:44.506952",
-      "last_seen_at": "2026-12-16T20:52:39.508022"
+      "last_seen_at": "2026-12-17T19:54:47.092167"
     },
     {
       "id": 1203638,
@@ -285,7 +336,6 @@
       "brand": "中金公司",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
       "company_tags": [
-        "foreign",
         "listed"
       ],
       "url": "https://cicc.zhiye.com/social/detail?jobAdId=98a78546-ad99-40de-9e92-88f178f265dd",
@@ -337,7 +387,7 @@
       ],
       "posted_at": "2026-12-10T08:53:55",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-16T20:01:12.194725"
+      "last_seen_at": "2026-12-17T20:02:41.278400"
     },
     {
       "id": 1203632,
@@ -346,7 +396,6 @@
       "brand": "中金公司",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
       "company_tags": [
-        "foreign",
         "listed"
       ],
       "url": "https://cicc.zhiye.com/social/detail?jobAdId=c6348ee4-c2fd-4072-9aeb-1cbe774603ff",
@@ -392,7 +441,7 @@
       ],
       "posted_at": "2026-12-10T07:11:54",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-16T20:01:12.194725"
+      "last_seen_at": "2026-12-17T20:02:41.278400"
     },
     {
       "id": 1203634,
@@ -401,7 +450,6 @@
       "brand": "中金公司",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
       "company_tags": [
-        "foreign",
         "listed"
       ],
       "url": "https://cicc.zhiye.com/social/detail?jobAdId=54f92c71-b3b5-4a83-b0b5-6aeb1861baf0",
@@ -444,7 +492,7 @@
       ],
       "posted_at": "2026-12-10T07:08:25",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-16T20:01:12.194725"
+      "last_seen_at": "2026-12-17T20:02:41.278400"
     },
     {
       "id": 1203639,
@@ -453,7 +501,6 @@
       "brand": "中金公司",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
       "company_tags": [
-        "foreign",
         "listed"
       ],
       "url": "https://cicc.zhiye.com/social/detail?jobAdId=76c6e6c9-ba1f-466f-9581-e2324ec171da",
@@ -502,7 +549,7 @@
       ],
       "posted_at": "2026-12-10T06:04:49",
       "first_seen_at": "2026-12-11T14:21:58.047010",
-      "last_seen_at": "2026-12-16T20:01:12.194725"
+      "last_seen_at": "2026-12-17T20:02:41.278400"
     },
     {
       "id": 1205519,
@@ -557,7 +604,7 @@
       ],
       "posted_at": "2026-12-10T00:33:41",
       "first_seen_at": "2026-12-11T21:30:57.407416",
-      "last_seen_at": "2026-12-16T21:10:22.521813"
+      "last_seen_at": "2026-12-17T21:04:39.713954"
     },
     {
       "id": 1199806,
@@ -606,7 +653,7 @@
       "skills": [],
       "posted_at": "2026-12-09T00:00:00",
       "first_seen_at": "2026-12-09T19:56:19.948067",
-      "last_seen_at": "2026-12-16T19:29:39.855437"
+      "last_seen_at": "2026-12-17T19:34:13.083971"
     },
     {
       "id": 1196537,
@@ -664,7 +711,7 @@
       ],
       "posted_at": "2026-12-08T08:35:14",
       "first_seen_at": "2026-12-08T19:09:21.463488",
-      "last_seen_at": "2026-12-16T19:12:29.931215"
+      "last_seen_at": "2026-12-17T19:09:56.586214"
     },
     {
       "id": 1200063,
@@ -731,7 +778,7 @@
       ],
       "posted_at": "2026-12-08T02:57:22",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-16T19:49:00.762453"
+      "last_seen_at": "2026-12-17T19:46:35.078584"
     },
     {
       "id": 1200064,
@@ -799,7 +846,7 @@
       ],
       "posted_at": "2026-12-08T02:54:41",
       "first_seen_at": "2026-12-09T20:19:36.051721",
-      "last_seen_at": "2026-12-16T19:49:00.762453"
+      "last_seen_at": "2026-12-17T19:46:35.078584"
     },
     {
       "id": 1197321,
@@ -852,7 +899,7 @@
       ],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:45:08.830430",
-      "last_seen_at": "2026-12-16T19:49:50.332197"
+      "last_seen_at": "2026-12-17T19:54:02.327066"
     },
     {
       "id": 1196453,
@@ -904,7 +951,7 @@
       "skills": [],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:06:59.477406",
-      "last_seen_at": "2026-12-16T19:29:39.855437"
+      "last_seen_at": "2026-12-17T19:34:13.083971"
     },
     {
       "id": 1196452,
@@ -956,7 +1003,7 @@
       "skills": [],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:06:59.477406",
-      "last_seen_at": "2026-12-16T19:29:39.855437"
+      "last_seen_at": "2026-12-17T21:10:12.055446"
     },
     {
       "id": 1196451,
@@ -1010,7 +1057,7 @@
       "skills": [],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:06:59.477406",
-      "last_seen_at": "2026-12-16T19:29:39.855437"
+      "last_seen_at": "2026-12-17T19:34:13.083971"
     },
     {
       "id": 1196450,
@@ -1057,7 +1104,7 @@
       "skills": [],
       "posted_at": "2026-12-08T00:00:00",
       "first_seen_at": "2026-12-08T19:06:59.477406",
-      "last_seen_at": "2026-12-16T19:29:39.855437"
+      "last_seen_at": "2026-12-17T19:34:13.083971"
     },
     {
       "id": 1198331,
@@ -1108,7 +1155,7 @@
       "skills": [],
       "posted_at": "2026-12-07T09:57:14",
       "first_seen_at": "2026-12-08T20:43:41.065363",
-      "last_seen_at": "2026-12-16T21:48:23.935807"
+      "last_seen_at": "2026-12-17T21:44:37.357312"
     },
     {
       "id": 1193054,
@@ -1172,7 +1219,7 @@
       ],
       "posted_at": "2026-12-04T10:46:37",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-16T20:27:10.089005"
+      "last_seen_at": "2026-12-17T20:56:20.353850"
     },
     {
       "id": 1193052,
@@ -1231,7 +1278,7 @@
       ],
       "posted_at": "2026-12-04T10:24:28",
       "first_seen_at": "2026-12-04T20:46:16.412768",
-      "last_seen_at": "2026-12-16T20:27:10.089005"
+      "last_seen_at": "2026-12-17T20:56:20.353850"
     },
     {
       "id": 1192443,
@@ -1240,7 +1287,6 @@
       "brand": "中金公司",
       "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LmWkd3FQ4CB2z7kBd3nn5bY.png",
       "company_tags": [
-        "foreign",
         "listed"
       ],
       "url": "https://cicc.zhiye.com/social/detail?jobAdId=4e19124f-544b-44c7-8194-3c9e19e1d154",
@@ -1285,7 +1331,7 @@
       ],
       "posted_at": "2026-12-04T06:43:58",
       "first_seen_at": "2026-12-04T20:01:50.882303",
-      "last_seen_at": "2026-12-16T20:01:12.194725"
+      "last_seen_at": "2026-12-17T20:02:41.278400"
     },
     {
       "id": 1187458,
@@ -1328,7 +1374,7 @@
       ],
       "posted_at": "2026-12-03T08:51:00",
       "first_seen_at": "2026-12-03T17:36:26.009325",
-      "last_seen_at": "2026-12-16T20:10:18.911230"
+      "last_seen_at": "2026-12-17T20:03:06.973385"
     },
     {
       "id": 1186496,
@@ -1384,7 +1430,7 @@
       ],
       "posted_at": "2026-12-02T06:29:28",
       "first_seen_at": "2026-12-03T16:49:53.240582",
-      "last_seen_at": "2026-12-16T20:05:59.037600"
+      "last_seen_at": "2026-12-17T20:07:19.355744"
     },
     {
       "id": 1184755,
@@ -1435,7 +1481,7 @@
       "skills": [],
       "posted_at": "2026-12-01T18:07:53",
       "first_seen_at": "2026-12-03T16:13:44.537515",
-      "last_seen_at": "2026-12-16T19:20:34.936324"
+      "last_seen_at": "2026-12-17T19:11:33.881327"
     },
     {
       "id": 1184735,
@@ -1480,7 +1526,7 @@
       "skills": [],
       "posted_at": "2026-12-01T18:07:53",
       "first_seen_at": "2026-12-03T16:12:53.314725",
-      "last_seen_at": "2026-12-16T19:19:49.656726"
+      "last_seen_at": "2026-12-17T19:10:48.808487"
     },
     {
       "id": 1190456,
@@ -1535,7 +1581,7 @@
       ],
       "posted_at": "2026-12-01T10:54:36",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-16T20:27:10.089005"
+      "last_seen_at": "2026-12-17T20:56:20.353850"
     },
     {
       "id": 1188546,
@@ -1594,7 +1640,7 @@
       ],
       "posted_at": "2026-12-01T07:57:19",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-16T20:33:03.492327"
+      "last_seen_at": "2026-12-17T19:45:14.262866"
     },
     {
       "id": 1190715,
@@ -1642,7 +1688,7 @@
       ],
       "posted_at": "2026-12-01T05:00:00",
       "first_seen_at": "2026-12-03T18:57:57.050701",
-      "last_seen_at": "2026-12-16T20:52:39.508022"
+      "last_seen_at": "2026-12-17T19:54:47.092167"
     },
     {
       "id": 1190506,
@@ -1700,7 +1746,7 @@
       ],
       "posted_at": "2026-12-01T02:35:28",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-16T20:27:10.089005"
+      "last_seen_at": "2026-12-17T20:56:20.353850"
     },
     {
       "id": 1181216,
@@ -1759,7 +1805,7 @@
       ],
       "posted_at": "2026-11-30T16:45:42",
       "first_seen_at": "2026-11-30T19:12:27.519117",
-      "last_seen_at": "2026-12-16T20:27:10.089005"
+      "last_seen_at": "2026-12-17T20:56:20.353850"
     },
     {
       "id": 1183621,
@@ -1814,7 +1860,7 @@
       ],
       "posted_at": "2026-11-30T15:21:11",
       "first_seen_at": "2026-11-30T22:50:25.909165",
-      "last_seen_at": "2026-12-16T21:10:22.521813"
+      "last_seen_at": "2026-12-17T21:04:39.713954"
     },
     {
       "id": 1178864,
@@ -1876,7 +1922,7 @@
       ],
       "posted_at": "2026-11-27T18:02:57",
       "first_seen_at": "2026-11-27T21:42:17.137641",
-      "last_seen_at": "2026-12-16T19:07:28.069285"
+      "last_seen_at": "2026-12-17T19:07:11.025514"
     },
     {
       "id": 1179267,
@@ -1933,7 +1979,7 @@
       ],
       "posted_at": "2026-11-27T12:14:07",
       "first_seen_at": "2026-11-27T22:58:37.108282",
-      "last_seen_at": "2026-12-16T21:28:21.476940"
+      "last_seen_at": "2026-12-17T21:24:34.127005"
     },
     {
       "id": 1176323,
@@ -1984,7 +2030,7 @@
       "skills": [],
       "posted_at": "2026-11-26T13:31:22",
       "first_seen_at": "2026-11-26T23:11:42.675887",
-      "last_seen_at": "2026-12-16T20:05:59.037600"
+      "last_seen_at": "2026-12-17T20:07:19.355744"
     },
     {
       "id": 1171003,
@@ -2045,7 +2091,7 @@
       ],
       "posted_at": "2026-11-25T11:42:04",
       "first_seen_at": "2026-11-25T19:07:58.087119",
-      "last_seen_at": "2026-12-16T20:27:10.089005"
+      "last_seen_at": "2026-12-17T20:56:20.353850"
     },
     {
       "id": 1168715,
@@ -2101,7 +2147,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T20:39:18.988582",
-      "last_seen_at": "2026-12-16T19:19:01.513028"
+      "last_seen_at": "2026-12-17T19:18:57.511570"
     },
     {
       "id": 1163960,
@@ -2156,7 +2202,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-23T19:07:42.762995",
-      "last_seen_at": "2026-12-16T19:48:59.578579"
+      "last_seen_at": "2026-12-17T20:55:06.774437"
     },
     {
       "id": 1211548,
@@ -2211,7 +2257,7 @@
       "skills": [],
       "posted_at": "2026-11-22T23:30:22.144000",
       "first_seen_at": "2026-12-16T19:29:06.873393",
-      "last_seen_at": "2026-12-16T19:30:37.960195"
+      "last_seen_at": "2026-12-17T19:28:29.417932"
     },
     {
       "id": 1161526,
@@ -2263,7 +2309,7 @@
       "skills": [],
       "posted_at": "2026-11-20T21:57:35",
       "first_seen_at": "2026-11-20T22:50:43.345777",
-      "last_seen_at": "2026-12-16T21:10:22.521813"
+      "last_seen_at": "2026-12-17T21:04:39.713954"
     },
     {
       "id": 1159249,
@@ -2316,188 +2362,7 @@
       ],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T19:07:00.366838",
-      "last_seen_at": "2026-12-16T20:34:20.766820"
-    },
-    {
-      "id": 1158462,
-      "title": "广州期货-研究中心实习生",
-      "company": "越秀集团",
-      "brand": "越秀集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/q6sNj3nvc6D5BWJn2uWSQu.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://wecruit.hotjob.cn/SU5f2a75379b0d7882cc5135c2/pb/posDetail.html?postId=6afd6a2c80d178ea73af4198&postType=intern",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": "卖方分析师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [],
-      "majors": [
-        "金融学类",
-        "金融学",
-        "数学类",
-        "统计学类"
-      ],
-      "graduation_requirement": "教育背景：硕士在读，金融、经济、统计、数学等相关专业；",
-      "major_requirement": "金融、经济、统计、数学等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel",
-        "Word",
-        "PPT",
-        "office办公软件",
-        "Python",
-        "Matlab"
-      ],
-      "posted_at": "2026-11-18T16:52:53",
-      "first_seen_at": "2026-11-19T23:41:38.958120",
-      "last_seen_at": "2026-12-12T03:34:26.912087"
-    },
-    {
-      "id": 1154720,
-      "title": "广州期货-研究中心实习生",
-      "company": "广州期货",
-      "brand": "广州期货",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://wecruit.hotjob.cn/SU5f2a6d7e9b0d7882cc51349e/pb/posDetail.html?postId=6afd6a2c80d178ea73af4198&postType=intern",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": "卖方分析师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类",
-        "金融工程",
-        "数学类",
-        "统计学类"
-      ],
-      "graduation_requirement": "硕士在读",
-      "major_requirement": "金融、经济、统计、数学等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel",
-        "Word",
-        "PPT",
-        "其他office办公软件",
-        "Python",
-        "Matlab",
-        "文字功底",
-        "撰写专题研报、行业分析报告"
-      ],
-      "posted_at": "2026-11-18T16:52:53",
-      "first_seen_at": "2026-11-19T01:30:41.398726",
-      "last_seen_at": "2026-12-12T06:49:29.627323"
-    },
-    {
-      "id": 1153480,
-      "title": "一般账户投资部实习生(J48100)",
-      "company": "泰康保险集团股份有限公司",
-      "brand": "泰康",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Hi9qX3JFf8d2NMW6J1t4n1w.png",
-      "company_tags": [],
-      "url": "https://jobtaikang.zhiye.com/intern/detail?jobAdId=8b82082e-4edf-4e06-8d6a-4e281a99baaa",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "金融",
-      "subcategory": "证券/基金/期货",
-      "category_l3": "买方分析师",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "金融学类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "硕士及以上学历，金融、经济等专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "金融学基础",
-        "大类资产、资产定价、投资组合理论、资产配置",
-        "信息检索",
-        "文献资料阅读",
-        "归纳总结能力",
-        "Python",
-        "数据处理和分析",
-        "研究复现和验证"
-      ],
-      "posted_at": "2026-11-18T13:49:24",
-      "first_seen_at": "2026-11-18T21:51:54.118696",
-      "last_seen_at": "2026-12-16T20:50:41.838152"
+      "last_seen_at": "2026-12-17T19:56:47.604235"
     }
   ]
 }
